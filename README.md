@@ -1,5 +1,13 @@
 # jS-border-radius-hw
 
+## Gradient and Radius Generator
+
+A browser tool with two color inputs, a radius input, a preview and a CSS output area.
+
+Change both colors and the radius, then use Generate and compare the output to the preview.
+
+**Project files:** [index.html](./index.html) · [script.js](./script.js) · [main.css](./main.css)
+
 ![Image alt](https://github.com/AndyMagwayer/jS-border-radius-hw/blob/main/Screenshot%202023-09-08%20191929.png)
 
 # Deploy: https://border-radius-hw-maga.netlify.app/
