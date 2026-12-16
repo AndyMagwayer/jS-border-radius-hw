@@ -27,3 +27,7 @@
    - This line sets the `borderRadius` CSS property of the `gradientPreview` element to the value represented by `borderRadius`. The `+ 'px'` portion appends the 'px' unit to the value to specify that it is in pixels.
 
 This code calculates the gradient and border radius values based on the user's input and then applies those values to the preview container's style.
+
+## Reuse just the generated declarations
+
+[script.js](script.js) writes two declarations into the read-only output: `background: linear-gradient(to right, …)` and `border-radius`. Paste both into an existing CSS selector; the tool does not supply one. The airplane background in [main.css](main.css) belongs to the demo container, not the generated result.
