@@ -27,3 +27,7 @@
    - This line sets the `borderRadius` CSS property of the `gradientPreview` element to the value represented by `borderRadius`. The `+ 'px'` portion appends the 'px' unit to the value to specify that it is in pixels.
 
 This code calculates the gradient and border radius values based on the user's input and then applies those values to the preview container's style.
+
+## Min and max are not enforced by the preview code
+
+[index.html](index.html) declares a range of 0–100 for the numeric input, but the Generate handler reads the value without checking validity. If adapting the example, handle blank and out-of-range values before writing both the preview and the CSS output; otherwise the two can disagree.
