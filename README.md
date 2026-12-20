@@ -27,3 +27,7 @@
    - This line sets the `borderRadius` CSS property of the `gradientPreview` element to the value represented by `borderRadius`. The `+ 'px'` portion appends the 'px' unit to the value to specify that it is in pixels.
 
 This code calculates the gradient and border radius values based on the user's input and then applies those values to the preview container's style.
+
+## Gradient order matters
+
+[script.js](script.js) applies `linear-gradient(to right, …)` in both the preview and the copied text. The first color is the left stop and the second is the right stop. Use contrasting colors to verify a direction change; update both the preview assignment and the serialized declaration together.
