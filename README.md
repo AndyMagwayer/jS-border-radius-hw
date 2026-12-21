@@ -27,3 +27,7 @@
    - This line sets the `borderRadius` CSS property of the `gradientPreview` element to the value represented by `borderRadius`. The `+ 'px'` portion appends the 'px' unit to the value to specify that it is in pixels.
 
 This code calculates the gradient and border radius values based on the user's input and then applies those values to the preview container's style.
+
+## Preview refresh is manual
+
+Changing a color input does not immediately regenerate the preview or the output: [script.js](script.js) reads all three values in the Generate button’s click handler. Click Generate again before comparing copied CSS; if redesigning for live preview, use the same generation routine for all controls.
