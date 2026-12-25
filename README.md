@@ -27,3 +27,7 @@
    - This line sets the `borderRadius` CSS property of the `gradientPreview` element to the value represented by `borderRadius`. The `+ 'px'` portion appends the 'px' unit to the value to specify that it is in pixels.
 
 This code calculates the gradient and border radius values based on the user's input and then applies those values to the preview container's style.
+
+## Make the generated CSS field easy to identify
+
+The color and radius inputs have explicit labels in [index.html](index.html), but the read-only `#css-code` textarea has no visible label or accessible name in the checked-in markup. It is the field populated by [script.js](script.js) when Generate is clicked. A future accessibility pass should give it a name such as “Generated CSS”; verify that keyboard users can reach it and select the generated text while it remains read-only. This check follows the source rather than a completed browser test.
